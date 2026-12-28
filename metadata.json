@@ -1,0 +1,6 @@
+{
+  "name": "XAI Fraud Lab",
+  "description": "Explainable AI (XAI) fraud detection dashboard powered by a live Python ML and exact Shapley value backend, built from the Rajeev Institute of Technology (VTU) mini project report.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

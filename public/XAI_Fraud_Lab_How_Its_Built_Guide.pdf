@@ -1,0 +1,1251 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+2 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier-Bold /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Type /Pages /Kids [7 0 R 9 0 R 11 0 R 13 0 R 15 0 R] /Count 5 >>
+endobj
+6 0 obj
+<< /Length 9163 >>
+stream
+0.60 w
+0.059 0.090 0.165 rg
+0.00 716.00 595.00 126.00 re f
+0.60 w
+0.114 0.306 0.847 rg
+44.00 716.00 68.00 4.00 re f
+0.580 0.720 0.990 rg
+BT /F2 8.00 Tf 44.00 810.00 Td (TECHNICAL BUILD & VIVA GUIDE) Tj ET
+1.000 1.000 1.000 rg
+BT /F2 22.50 Tf 44.00 782.00 Td (XAI Fraud Lab) Tj ET
+0.840 0.880 0.950 rg
+BT /F1 10.20 Tf 44.00 763.00 Td (Explainable AI \(XAI\) for Fraud Detection  --  Web Application Architecture) Tj ET
+0.640 0.710 0.820 rg
+BT /F1 8.00 Tf 44.00 743.00 Td (Rajeev Institute of Technology, Hassan  |  Dept. of ISE  |  VTU Belagavi  |  2026-27) Tj ET
+0.640 0.710 0.820 rg
+BT /F1 7.30 Tf 44.00 729.00 Td (Anusha BN \(4RA25IS400\)  |  Prarthana KM \(4RA24IS029\)  |  Pruthvi \(4RA24IS033\)  |  Sanjana CM \(4RA24IS039\)  |  Guide: Mrs. Deepa R) Tj ET
+0.60 w
+0.114 0.306 0.847 rg
+44.00 691.00 3.00 14.00 re f
+0.060 0.090 0.160 rg
+BT /F2 12.00 Tf 54.00 694.00 Td (1. Purpose & What This Application Does) Tj ET
+0.390 0.450 0.550 rg
+BT /F1 8.00 Tf 54.00 680.00 Td (Built directly from the submitted Mini Project Report \(XAI_Fraud_Detection_Report_v3.pdf\)) Tj ET
+0.880 0.910 0.940 RG
+0.70 w 44.00 672.00 m 551.00 672.00 l S
+0.220 0.270 0.350 rg
+BT /F1 8.30 Tf 44.00 659.00 Td (XAI Fraud Lab turns the offline fraud detection mini project into a live, interactive full-stack) Tj ET
+0.220 0.270 0.350 rg
+BT /F1 8.30 Tf 44.00 647.60 Td (web dashboard. It generates 40,000 synthetic card transactions with 8 attributes, splits them into) Tj ET
+0.220 0.270 0.350 rg
+BT /F1 8.30 Tf 44.00 636.20 Td (stratified training \(22,400\), validation \(5,600\), and test \(12,000\) sets, trains Logistic) Tj ET
+0.220 0.270 0.350 rg
+BT /F1 8.30 Tf 44.00 624.80 Td (Regression, Random Forest, and Gradient Boosting models in Python, tunes decision thresholds by) Tj ET
+0.220 0.270 0.350 rg
+BT /F1 8.30 Tf 44.00 613.40 Td (validation F1-score, and explains individual predictions using exact 256-subset \(2^8\) Shapley) Tj ET
+0.220 0.270 0.350 rg
+BT /F1 8.30 Tf 44.00 602.00 Td (values in log-odds.) Tj ET
+0.220 0.270 0.350 rg
+BT /F1 8.30 Tf 44.00 585.60 Td (Users can switch between live Python results and the exact scikit-learn Table 7.1 benchmarks from) Tj ET
+0.220 0.270 0.350 rg
+BT /F1 8.30 Tf 44.00 574.20 Td (the PDF report, score custom or preset transactions \(including Fig. 7.3 and Fig. 7.6\), drag the) Tj ET
+0.220 0.270 0.350 rg
+BT /F1 8.30 Tf 44.00 562.80 Td (threshold slider to view live Confusion Matrix and Precision-Recall trade-offs, review flagged) Tj ET
+0.220 0.270 0.350 rg
+BT /F1 8.30 Tf 44.00 551.40 Td (alerts, record analyst decisions, and run all 5 verification tests from Table 6.1 directly in) Tj ET
+0.220 0.270 0.350 rg
+BT /F1 8.30 Tf 44.00 540.00 Td (Python.) Tj ET
+0.60 w
+0.114 0.306 0.847 rg
+44.00 515.60 3.00 14.00 re f
+0.060 0.090 0.160 rg
+BT /F2 12.00 Tf 54.00 518.60 Td (2. How the Backend & Frontend Are Connected) Tj ET
+0.390 0.450 0.550 rg
+BT /F1 8.00 Tf 54.00 504.60 Td (Three-tier localhost gateway pattern \(single public port 3000, zero CORS issues\)) Tj ET
+0.880 0.910 0.940 RG
+0.70 w 44.00 496.60 m 551.00 496.60 l S
+0.90 w
+0.973 0.980 0.992 rg
+0.780 0.820 0.880 RG
+44.00 405.60 148.00 74.00 re B
+0.60 w
+0.114 0.306 0.847 rg
+44.00 462.60 148.00 17.00 re f
+1.000 1.000 1.000 rg
+BT /F2 7.00 Tf 52.00 468.10 Td (BROWSER \(FRONTEND\)) Tj ET
+0.060 0.090 0.160 rg
+BT /F2 8.60 Tf 52.00 450.60 Td (React 19 + TypeScript) Tj ET
+0.300 0.360 0.450 rg
+BT /F1 7.30 Tf 52.00 438.60 Td (Tailwind CSS v4 + SVG Charts) Tj ET
+0.114 0.306 0.847 rg
+BT /F3 6.90 Tf 52.00 426.60 Td (Calls fetch\('/api/...'\)) Tj ET
+0.390 0.450 0.550 rg
+BT /F1 7.10 Tf 52.00 415.60 Td (Sends & renders JSON) Tj ET
+0.114 0.306 0.847 RG
+1.20 w 194.00 449.60 m 221.00 449.60 l S
+0.114 0.306 0.847 rg
+221.00 449.60 m 216.00 452.60 l 216.00 446.60 l f
+0.114 0.306 0.847 rg
+BT /F2 6.20 Tf 197.00 455.60 Td (HTTP) Tj ET
+0.059 0.463 0.431 RG
+1.20 w 221.00 432.60 m 194.00 432.60 l S
+0.059 0.463 0.431 rg
+194.00 432.60 m 199.00 435.60 l 199.00 429.60 l f
+0.059 0.463 0.431 rg
+BT /F2 6.20 Tf 197.00 421.60 Td (JSON) Tj ET
+0.90 w
+0.973 0.980 0.992 rg
+0.780 0.820 0.880 RG
+223.00 405.60 148.00 74.00 re B
+0.60 w
+0.118 0.161 0.231 rg
+223.00 462.60 148.00 17.00 re f
+1.000 1.000 1.000 rg
+BT /F2 7.00 Tf 231.00 468.10 Td (GATEWAY \(PORT 3000\)) Tj ET
+0.060 0.090 0.160 rg
+BT /F2 8.60 Tf 231.00 450.60 Td (Node.js + Express 4) Tj ET
+0.300 0.360 0.450 rg
+BT /F3 7.00 Tf 231.00 438.60 Td (File: server.ts) Tj ET
+0.300 0.360 0.450 rg
+BT /F1 7.10 Tf 231.00 426.60 Td (Spawns python3 worker) Tj ET
+0.390 0.450 0.550 rg
+BT /F1 7.10 Tf 231.00 415.60 Td (Proxies allowlisted /api/*) Tj ET
+0.114 0.306 0.847 RG
+1.20 w 373.00 449.60 m 400.00 449.60 l S
+0.114 0.306 0.847 rg
+400.00 449.60 m 395.00 452.60 l 395.00 446.60 l f
+0.114 0.306 0.847 rg
+BT /F2 6.20 Tf 375.00 455.60 Td (:5001) Tj ET
+0.059 0.463 0.431 RG
+1.20 w 400.00 432.60 m 373.00 432.60 l S
+0.059 0.463 0.431 rg
+373.00 432.60 m 378.00 435.60 l 378.00 429.60 l f
+0.059 0.463 0.431 rg
+BT /F2 6.20 Tf 376.00 421.60 Td (JSON) Tj ET
+1.00 w
+0.937 0.965 1.000 rg
+0.114 0.306 0.847 RG
+402.00 405.60 148.00 74.00 re B
+0.60 w
+0.059 0.463 0.431 rg
+402.00 462.60 148.00 17.00 re f
+1.000 1.000 1.000 rg
+BT /F2 7.00 Tf 410.00 468.10 Td (ML BACKEND \(PORT 5001\)) Tj ET
+0.060 0.090 0.160 rg
+BT /F2 8.60 Tf 410.00 450.60 Td (Python 3.11 API Server) Tj ET
+0.300 0.360 0.450 rg
+BT /F3 6.90 Tf 410.00 438.60 Td (backend/api_server.py) Tj ET
+0.114 0.306 0.847 rg
+BT /F3 6.90 Tf 410.00 426.60 Td (backend/fraud_engine.py) Tj ET
+0.390 0.450 0.550 rg
+BT /F1 7.10 Tf 410.00 415.60 Td (Models + 256-subset Shapley) Tj ET
+0.390 0.450 0.550 RG
+0.90 w 476.00 405.60 m 476.00 392.60 l S
+0.390 0.450 0.550 rg
+476.00 392.60 m 473.00 397.60 l 479.00 397.60 l f
+0.60 w
+0.973 0.980 0.992 rg
+0.780 0.820 0.880 RG
+410.00 367.60 132.00 25.00 re B
+0.150 0.200 0.280 rg
+BT /F3 6.80 Tf 418.00 382.60 Td (analyst_decisions.json) Tj ET
+0.390 0.450 0.550 rg
+BT /F1 6.60 Tf 418.00 372.60 Td (Stores saved analyst verdicts) Tj ET
+0.60 w
+0.114 0.306 0.847 rg
+44.00 350.60 3.00 14.00 re f
+0.060 0.090 0.160 rg
+BT /F2 12.00 Tf 54.00 353.60 Td (3. Step-by-Step Request Lifecycle) Tj ET
+0.390 0.450 0.550 rg
+BT /F1 8.00 Tf 54.00 339.60 Td (What happens when a user clicks 'Score & Explain Transaction') Tj ET
+0.880 0.910 0.940 RG
+0.70 w 44.00 331.60 m 551.00 331.60 l S
+0.114 0.306 0.847 rg
+BT /F2 8.00 Tf 48.00 318.60 Td (Step 1:) Tj ET
+0.220 0.270 0.350 rg
+BT /F1 7.90 Tf 90.00 318.60 Td (On startup, server.ts spawns python3 backend/api_server.py \(no shell\) and polls /health) Tj ET
+0.220 0.270 0.350 rg
+BT /F1 7.90 Tf 90.00 308.20 Td (until the 3 ML models finish training on 40,000 synthetic transactions \(~10 seconds\).) Tj ET
+0.114 0.306 0.847 rg
+BT /F2 8.00 Tf 48.00 293.80 Td (Step 2:) Tj ET
+0.220 0.270 0.350 rg
+BT /F1 7.90 Tf 90.00 293.80 Td (The user enters 8 transaction features in React \(ScorerView.tsx\) and clicks 'Score &) Tj ET
+0.220 0.270 0.350 rg
+BT /F1 7.90 Tf 90.00 283.40 Td (Explain Transaction'.) Tj ET
+0.114 0.306 0.847 rg
+BT /F2 8.00 Tf 48.00 269.00 Td (Step 3:) Tj ET
+0.220 0.270 0.350 rg
+BT /F1 7.90 Tf 90.00 269.00 Td (src/api.ts sends POST /api/score with JSON { features, modelId } to the same origin) Tj ET
+0.220 0.270 0.350 rg
+BT /F1 7.90 Tf 90.00 258.60 Td (\(port 3000\).) Tj ET
+0.114 0.306 0.847 rg
+BT /F2 8.00 Tf 48.00 244.20 Td (Step 4:) Tj ET
+0.220 0.270 0.350 rg
+BT /F1 7.90 Tf 90.00 244.20 Td (Express verifies '/score' is in ALLOWED_POST_PATHS, enforces a 64 KB limit, and proxies) Tj ET
+0.220 0.270 0.350 rg
+BT /F1 7.90 Tf 90.00 233.80 Td (it to http://127.0.0.1:5001/score.) Tj ET
+0.114 0.306 0.847 rg
+BT /F2 8.00 Tf 48.00 219.40 Td (Step 5:) Tj ET
+0.220 0.270 0.350 rg
+BT /F1 7.90 Tf 90.00 219.40 Td (Python validates all 8 numeric fields \(raising ValueError -> HTTP 400 if invalid\),) Tj ET
+0.220 0.270 0.350 rg
+BT /F1 7.90 Tf 90.00 209.00 Td (scores the record, computes exact Shapley values over all 256 coalitions, and runs the) Tj ET
+0.220 0.270 0.350 rg
+BT /F1 7.90 Tf 90.00 198.60 Td (what-if check.) Tj ET
+0.114 0.306 0.847 rg
+BT /F2 8.00 Tf 48.00 184.20 Td (Step 6:) Tj ET
+0.220 0.270 0.350 rg
+BT /F1 7.90 Tf 90.00 184.20 Td (Python returns JSON with score, decision, base value, output log-odds, additivity error,) Tj ET
+0.220 0.270 0.350 rg
+BT /F1 7.90 Tf 90.00 173.80 Td (and ranked phi contributions. React renders the diverging bar chart immediately.) Tj ET
+0.60 w
+0.945 0.960 0.976 rg
+0.820 0.850 0.900 RG
+44.00 76.00 507.00 52.00 re B
+0.060 0.090 0.160 rg
+BT /F2 8.40 Tf 56.00 112.00 Td (Why put Express between React and Python?) Tj ET
+0.250 0.300 0.380 rg
+BT /F1 7.70 Tf 56.00 99.00 Td (The host exposes one public port \(3000\). Express serves the React UI and forwards /api/* to) Tj ET
+0.250 0.300 0.380 rg
+BT /F1 7.70 Tf 56.00 88.40 Td (Python privately on 127.0.0.1:5001 so both share one origin \(zero CORS issues\) and Python) Tj ET
+0.250 0.300 0.380 rg
+BT /F1 7.70 Tf 56.00 77.80 Td (starts/stops automatically with the server.) Tj ET
+0.860 0.890 0.930 RG
+0.60 w 44.00 42.00 m 551.00 42.00 l S
+0.450 0.500 0.580 rg
+BT /F1 7.50 Tf 44.00 28.00 Td (XAI Fraud Lab  |  How It's Built & Viva Guide  |  RIT Hassan \(VTU 2026-27\)) Tj ET
+0.390 0.450 0.550 rg
+BT /F2 7.50 Tf 499.00 28.00 Td (Page 1 of 5) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 5 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 1 0 R /F2 2 0 R /F3 3 0 R /F4 4 0 R >> >> /Contents 6 0 R >>
+endobj
+8 0 obj
+<< /Length 13085 >>
+stream
+0.60 w
+0.114 0.306 0.847 rg
+0.00 832.00 595.00 10.00 re f
+0.60 w
+0.114 0.306 0.847 rg
+44.00 793.00 3.00 14.00 re f
+0.060 0.090 0.160 rg
+BT /F2 12.00 Tf 54.00 796.00 Td (4. Technology Stack & Libraries Used) Tj ET
+0.390 0.450 0.550 rg
+BT /F1 8.00 Tf 54.00 782.00 Td (Every library in the live web app vs. the PDF report reference script) Tj ET
+0.880 0.910 0.940 RG
+0.70 w 44.00 774.00 m 551.00 774.00 l S
+0.60 w
+0.945 0.960 0.976 rg
+0.820 0.850 0.900 RG
+44.00 741.00 507.00 20.00 re B
+0.150 0.200 0.280 rg
+BT /F2 7.60 Tf 50.00 748.00 Td (Layer) Tj ET
+0.150 0.200 0.280 rg
+BT /F2 7.60 Tf 148.00 748.00 Td (Library / Tech) Tj ET
+0.150 0.200 0.280 rg
+BT /F2 7.60 Tf 256.00 748.00 Td (Key Modules) Tj ET
+0.150 0.200 0.280 rg
+BT /F2 7.60 Tf 378.00 748.00 Td (Purpose in Project) Tj ET
+0.45 w
+1.000 1.000 1.000 rg
+0.860 0.890 0.930 RG
+44.00 680.00 507.00 61.00 re B
+0.080 0.120 0.200 rg
+BT /F2 7.40 Tf 50.00 728.10 Td (Python Backend \(Live\)) Tj ET
+0.240 0.290 0.370 rg
+BT /F1 7.40 Tf 148.00 728.10 Td (Python 3.11 Standard) Tj ET
+0.240 0.290 0.370 rg
+BT /F1 7.40 Tf 148.00 717.90 Td (Library) Tj ET
+0.240 0.290 0.370 rg
+BT /F1 7.40 Tf 256.00 728.10 Td (http.server, math, random,) Tj ET
+0.240 0.290 0.370 rg
+BT /F1 7.40 Tf 256.00 717.90 Td (itertools, json, datetime, os) Tj ET
+0.240 0.290 0.370 rg
+BT /F1 7.40 Tf 378.00 728.10 Td (Generates 40,000 synthetic rows, trains all) Tj ET
+0.240 0.290 0.370 rg
+BT /F1 7.40 Tf 378.00 717.90 Td (3 ML models, computes exact 256-subset) Tj ET
+0.240 0.290 0.370 rg
+BT /F1 7.40 Tf 378.00 707.70 Td (Shapley values, runs tests, and serves JSON) Tj ET
+0.240 0.290 0.370 rg
+BT /F1 7.40 Tf 378.00 697.50 Td (REST API on port 5001 with zero pip) Tj ET
+0.240 0.290 0.370 rg
+BT /F1 7.40 Tf 378.00 687.30 Td (dependencies.) Tj ET
+0.45 w
+0.978 0.984 0.992 rg
+0.860 0.890 0.930 RG
+44.00 619.00 507.00 61.00 re B
+0.080 0.120 0.200 rg
+BT /F2 7.40 Tf 50.00 667.10 Td (Report Reference) Tj ET
+0.080 0.120 0.200 rg
+BT /F2 7.40 Tf 50.00 656.90 Td (\(Local\)) Tj ET
+0.240 0.290 0.370 rg
+BT /F1 7.40 Tf 148.00 667.10 Td (NumPy, scikit-learn,) Tj ET
+0.240 0.290 0.370 rg
+BT /F1 7.40 Tf 148.00 656.90 Td (Matplotlib) Tj ET
+0.240 0.290 0.370 rg
+BT /F1 7.40 Tf 256.00 667.10 Td (HistGradientBoosting,) Tj ET
+0.240 0.290 0.370 rg
+BT /F1 7.40 Tf 256.00 656.90 Td (RandomForest,) Tj ET
+0.240 0.290 0.370 rg
+BT /F1 7.40 Tf 256.00 646.70 Td (LogisticRegression,) Tj ET
+0.240 0.290 0.370 rg
+BT /F1 7.40 Tf 256.00 636.50 Td (StandardScaler) Tj ET
+0.240 0.290 0.370 rg
+BT /F1 7.40 Tf 378.00 667.10 Td (Original libraries from Table 3.2 of the PDF) Tj ET
+0.240 0.290 0.370 rg
+BT /F1 7.40 Tf 378.00 656.90 Td (report. Included verbatim in) Tj ET
+0.240 0.290 0.370 rg
+BT /F1 7.40 Tf 378.00 646.70 Td (backend/report_sklearn_reference.py and) Tj ET
+0.240 0.290 0.370 rg
+BT /F1 7.40 Tf 378.00 636.50 Td (requirements.txt for local Jupyter / VS Code) Tj ET
+0.240 0.290 0.370 rg
+BT /F1 7.40 Tf 378.00 626.30 Td (execution.) Tj ET
+0.45 w
+1.000 1.000 1.000 rg
+0.860 0.890 0.930 RG
+44.00 578.40 507.00 40.60 re B
+0.080 0.120 0.200 rg
+BT /F2 7.40 Tf 50.00 606.10 Td (Web Gateway & Proxy) Tj ET
+0.240 0.290 0.370 rg
+BT /F1 7.40 Tf 148.00 606.10 Td (Node.js + Express 4) Tj ET
+0.240 0.290 0.370 rg
+BT /F1 7.40 Tf 256.00 606.10 Td (express, dotenv,) Tj ET
+0.240 0.290 0.370 rg
+BT /F1 7.40 Tf 256.00 595.90 Td (child_process.spawn, fetch) Tj ET
+0.240 0.290 0.370 rg
+BT /F1 7.40 Tf 378.00 606.10 Td (Serves the frontend on port 3000, launches) Tj ET
+0.240 0.290 0.370 rg
+BT /F1 7.40 Tf 378.00 595.90 Td (and shuts down Python automatically, and) Tj ET
+0.240 0.290 0.370 rg
+BT /F1 7.40 Tf 378.00 585.70 Td (forwards allowlisted /api/* routes.) Tj ET
+0.45 w
+0.978 0.984 0.992 rg
+0.860 0.890 0.930 RG
+44.00 527.60 507.00 50.80 re B
+0.080 0.120 0.200 rg
+BT /F2 7.40 Tf 50.00 565.50 Td (Frontend UI) Tj ET
+0.240 0.290 0.370 rg
+BT /F1 7.40 Tf 148.00 565.50 Td (React 19 + TypeScript +) Tj ET
+0.240 0.290 0.370 rg
+BT /F1 7.40 Tf 148.00 555.30 Td (Vite) Tj ET
+0.240 0.290 0.370 rg
+BT /F1 7.40 Tf 256.00 565.50 Td (useState, useEffect, Fetch) Tj ET
+0.240 0.290 0.370 rg
+BT /F1 7.40 Tf 256.00 555.30 Td (API, strong TS types) Tj ET
+0.240 0.290 0.370 rg
+BT /F1 7.40 Tf 378.00 565.50 Td (Builds interactive dashboard views) Tj ET
+0.240 0.290 0.370 rg
+BT /F1 7.40 Tf 378.00 555.30 Td (\(Overview, Scorer, Threshold, Analyst Queue,) Tj ET
+0.240 0.290 0.370 rg
+BT /F1 7.40 Tf 378.00 545.10 Td (Tests\) and communicates with the backend via) Tj ET
+0.240 0.290 0.370 rg
+BT /F1 7.40 Tf 378.00 534.90 Td (src/api.ts.) Tj ET
+0.45 w
+1.000 1.000 1.000 rg
+0.860 0.890 0.930 RG
+44.00 487.00 507.00 40.60 re B
+0.080 0.120 0.200 rg
+BT /F2 7.40 Tf 50.00 514.70 Td (Styling & Icons) Tj ET
+0.240 0.290 0.370 rg
+BT /F1 7.40 Tf 148.00 514.70 Td (Tailwind CSS v4 + Lucide) Tj ET
+0.240 0.290 0.370 rg
+BT /F1 7.40 Tf 148.00 504.50 Td (React) Tj ET
+0.240 0.290 0.370 rg
+BT /F1 7.40 Tf 256.00 514.70 Td (Plus Jakarta Sans, DM Sans,) Tj ET
+0.240 0.290 0.370 rg
+BT /F1 7.40 Tf 256.00 504.50 Td (IBM Plex Mono) Tj ET
+0.240 0.290 0.370 rg
+BT /F1 7.40 Tf 378.00 514.70 Td (Clean responsive layout, hairline borders,) Tj ET
+0.240 0.290 0.370 rg
+BT /F1 7.40 Tf 378.00 504.50 Td (tabular numerals for aligned metrics, and) Tj ET
+0.240 0.290 0.370 rg
+BT /F1 7.40 Tf 378.00 494.30 Td (functional UI icons.) Tj ET
+0.45 w
+0.978 0.984 0.992 rg
+0.860 0.890 0.930 RG
+44.00 436.20 507.00 50.80 re B
+0.080 0.120 0.200 rg
+BT /F2 7.40 Tf 50.00 474.10 Td (Visualizations) Tj ET
+0.240 0.290 0.370 rg
+BT /F1 7.40 Tf 148.00 474.10 Td (Custom Responsive SVG) Tj ET
+0.240 0.290 0.370 rg
+BT /F1 7.40 Tf 148.00 463.90 Td (Charts) Tj ET
+0.240 0.290 0.370 rg
+BT /F1 7.40 Tf 256.00 474.10 Td (src/components/Charts.tsx) Tj ET
+0.240 0.290 0.370 rg
+BT /F1 7.40 Tf 378.00 474.10 Td (Grouped model comparison bars, global) Tj ET
+0.240 0.290 0.370 rg
+BT /F1 7.40 Tf 378.00 463.90 Td (feature importance bars, diverging Shapley) Tj ET
+0.240 0.290 0.370 rg
+BT /F1 7.40 Tf 378.00 453.70 Td (log-odds chart, and interactive Precision-) Tj ET
+0.240 0.290 0.370 rg
+BT /F1 7.40 Tf 378.00 443.50 Td (Recall curve.) Tj ET
+0.60 w
+0.114 0.306 0.847 rg
+44.00 411.20 3.00 14.00 re f
+0.060 0.090 0.160 rg
+BT /F2 12.00 Tf 54.00 414.20 Td (5. REST API Endpoints \(Frontend <-> Backend Contract\)) Tj ET
+0.390 0.450 0.550 rg
+BT /F1 8.00 Tf 54.00 400.20 Td (Browser calls /api/* on port 3000; Express forwards approved routes to Python on port 5001) Tj ET
+0.880 0.910 0.940 RG
+0.70 w 44.00 392.20 m 551.00 392.20 l S
+0.60 w
+0.945 0.960 0.976 rg
+0.820 0.850 0.900 RG
+44.00 359.20 507.00 20.00 re B
+0.150 0.200 0.280 rg
+BT /F2 7.60 Tf 50.00 366.20 Td (Method) Tj ET
+0.150 0.200 0.280 rg
+BT /F2 7.60 Tf 108.00 366.20 Td (Endpoint) Tj ET
+0.150 0.200 0.280 rg
+BT /F2 7.60 Tf 228.00 366.20 Td (Handler) Tj ET
+0.150 0.200 0.280 rg
+BT /F2 7.60 Tf 276.00 366.20 Td (Status) Tj ET
+0.150 0.200 0.280 rg
+BT /F2 7.60 Tf 328.00 366.20 Td (Description) Tj ET
+0.45 w
+1.000 1.000 1.000 rg
+0.860 0.890 0.930 RG
+44.00 330.60 507.00 28.60 re B
+0.080 0.120 0.200 rg
+BT /F3 7.30 Tf 50.00 346.90 Td (GET) Tj ET
+0.240 0.290 0.370 rg
+BT /F3 7.30 Tf 108.00 346.90 Td (/api/health) Tj ET
+0.240 0.290 0.370 rg
+BT /F1 7.30 Tf 228.00 346.90 Td (Python) Tj ET
+0.240 0.290 0.370 rg
+BT /F1 7.30 Tf 276.00 346.90 Td (200) Tj ET
+0.240 0.290 0.370 rg
+BT /F1 7.30 Tf 328.00 346.90 Td (Checks Python runtime version, boot latency, selected) Tj ET
+0.240 0.290 0.370 rg
+BT /F1 7.30 Tf 328.00 337.10 Td (model, and dataset row count.) Tj ET
+0.45 w
+0.978 0.984 0.992 rg
+0.860 0.890 0.930 RG
+44.00 302.00 507.00 28.60 re B
+0.080 0.120 0.200 rg
+BT /F3 7.30 Tf 50.00 318.30 Td (GET) Tj ET
+0.240 0.290 0.370 rg
+BT /F3 7.30 Tf 108.00 318.30 Td (/api/runtime-info) Tj ET
+0.240 0.290 0.370 rg
+BT /F1 7.30 Tf 228.00 318.30 Td (Express) Tj ET
+0.240 0.290 0.370 rg
+BT /F1 7.30 Tf 276.00 318.30 Td (200) Tj ET
+0.240 0.290 0.370 rg
+BT /F1 7.30 Tf 328.00 318.30 Td (Combines Node.js gateway metadata with Python /health) Tj ET
+0.240 0.290 0.370 rg
+BT /F1 7.30 Tf 328.00 308.50 Td (output.) Tj ET
+0.45 w
+1.000 1.000 1.000 rg
+0.860 0.890 0.930 RG
+44.00 263.60 507.00 38.40 re B
+0.080 0.120 0.200 rg
+BT /F3 7.30 Tf 50.00 289.70 Td (GET) Tj ET
+0.240 0.290 0.370 rg
+BT /F3 7.30 Tf 108.00 289.70 Td (/api/overview) Tj ET
+0.240 0.290 0.370 rg
+BT /F1 7.30 Tf 228.00 289.70 Td (Python) Tj ET
+0.240 0.290 0.370 rg
+BT /F1 7.30 Tf 276.00 289.70 Td (200) Tj ET
+0.240 0.290 0.370 rg
+BT /F1 7.30 Tf 328.00 289.70 Td (Returns dataset split stats, live model metrics, global) Tj ET
+0.240 0.290 0.370 rg
+BT /F1 7.30 Tf 328.00 279.90 Td (Shapley importance, PR curves, and Table 7.1 reference) Tj ET
+0.240 0.290 0.370 rg
+BT /F1 7.30 Tf 328.00 270.10 Td (values.) Tj ET
+0.45 w
+0.978 0.984 0.992 rg
+0.860 0.890 0.930 RG
+44.00 225.20 507.00 38.40 re B
+0.080 0.120 0.200 rg
+BT /F3 7.30 Tf 50.00 251.30 Td (POST) Tj ET
+0.240 0.290 0.370 rg
+BT /F3 7.30 Tf 108.00 251.30 Td (/api/score) Tj ET
+0.240 0.290 0.370 rg
+BT /F1 7.30 Tf 228.00 251.30 Td (Python) Tj ET
+0.240 0.290 0.370 rg
+BT /F1 7.30 Tf 276.00 251.30 Td (200 / 400) Tj ET
+0.240 0.290 0.370 rg
+BT /F1 7.30 Tf 328.00 251.30 Td (Validates all 8 features \(HTTP 400 ValueError if missing\),) Tj ET
+0.240 0.290 0.370 rg
+BT /F1 7.30 Tf 328.00 241.50 Td (returns fraud score, exact Shapley values, additivity) Tj ET
+0.240 0.290 0.370 rg
+BT /F1 7.30 Tf 328.00 231.70 Td (error, and counterfactual check.) Tj ET
+0.45 w
+1.000 1.000 1.000 rg
+0.860 0.890 0.930 RG
+44.00 196.60 507.00 28.60 re B
+0.080 0.120 0.200 rg
+BT /F3 7.30 Tf 50.00 212.90 Td (GET) Tj ET
+0.240 0.290 0.370 rg
+BT /F3 7.30 Tf 108.00 212.90 Td (/api/threshold) Tj ET
+0.240 0.290 0.370 rg
+BT /F1 7.30 Tf 228.00 212.90 Td (Python) Tj ET
+0.240 0.290 0.370 rg
+BT /F1 7.30 Tf 276.00 212.90 Td (200) Tj ET
+0.240 0.290 0.370 rg
+BT /F1 7.30 Tf 328.00 212.90 Td (Query params ?model=...&t=... Recomputes live Confusion) Tj ET
+0.240 0.290 0.370 rg
+BT /F1 7.30 Tf 328.00 203.10 Td (Matrix, alerts, precision, recall, F1, and sweep table.) Tj ET
+0.45 w
+0.978 0.984 0.992 rg
+0.860 0.890 0.930 RG
+44.00 168.00 507.00 28.60 re B
+0.080 0.120 0.200 rg
+BT /F3 7.30 Tf 50.00 184.30 Td (GET) Tj ET
+0.240 0.290 0.370 rg
+BT /F3 7.30 Tf 108.00 184.30 Td (/api/transactions) Tj ET
+0.240 0.290 0.370 rg
+BT /F1 7.30 Tf 228.00 184.30 Td (Python) Tj ET
+0.240 0.290 0.370 rg
+BT /F1 7.30 Tf 276.00 184.30 Td (200) Tj ET
+0.240 0.290 0.370 rg
+BT /F1 7.30 Tf 328.00 184.30 Td (Filters/searches sampled test transactions \(all, flagged,) Tj ET
+0.240 0.290 0.370 rg
+BT /F1 7.30 Tf 328.00 174.50 Td (fraud_actual, genuine, reviewed\) with review verdicts.) Tj ET
+0.45 w
+1.000 1.000 1.000 rg
+0.860 0.890 0.930 RG
+44.00 139.40 507.00 28.60 re B
+0.080 0.120 0.200 rg
+BT /F3 7.30 Tf 50.00 155.70 Td (GET) Tj ET
+0.240 0.290 0.370 rg
+BT /F3 7.30 Tf 108.00 155.70 Td (/api/sample-cases) Tj ET
+0.240 0.290 0.370 rg
+BT /F1 7.30 Tf 228.00 155.70 Td (Python) Tj ET
+0.240 0.290 0.370 rg
+BT /F1 7.30 Tf 276.00 155.70 Td (200) Tj ET
+0.240 0.290 0.370 rg
+BT /F1 7.30 Tf 328.00 155.70 Td (Returns preset transactions: Fig. 7.3 flagged case, Fig.) Tj ET
+0.240 0.290 0.370 rg
+BT /F1 7.30 Tf 328.00 145.90 Td (7.6 low-risk case, top live fraud, and median genuine.) Tj ET
+0.45 w
+0.978 0.984 0.992 rg
+0.860 0.890 0.930 RG
+44.00 101.00 507.00 38.40 re B
+0.080 0.120 0.200 rg
+BT /F3 7.30 Tf 50.00 127.10 Td (GET / POST) Tj ET
+0.240 0.290 0.370 rg
+BT /F3 7.30 Tf 108.00 127.10 Td (/api/decisions) Tj ET
+0.240 0.290 0.370 rg
+BT /F1 7.30 Tf 228.00 127.10 Td (Python) Tj ET
+0.240 0.290 0.370 rg
+BT /F1 7.30 Tf 276.00 127.10 Td (200 / 201) Tj ET
+0.240 0.290 0.370 rg
+BT /F1 7.30 Tf 328.00 127.10 Td (Lists or saves human analyst decisions \(confirmed_fraud,) Tj ET
+0.240 0.290 0.370 rg
+BT /F1 7.30 Tf 328.00 117.30 Td (false_alarm, needs_customer_check\) to) Tj ET
+0.240 0.290 0.370 rg
+BT /F1 7.30 Tf 328.00 107.50 Td (analyst_decisions.json.) Tj ET
+0.45 w
+1.000 1.000 1.000 rg
+0.860 0.890 0.930 RG
+44.00 72.40 507.00 28.60 re B
+0.080 0.120 0.200 rg
+BT /F3 7.30 Tf 50.00 88.70 Td (POST) Tj ET
+0.240 0.290 0.370 rg
+BT /F3 7.30 Tf 108.00 88.70 Td (/api/run-tests) Tj ET
+0.240 0.290 0.370 rg
+BT /F1 7.30 Tf 228.00 88.70 Td (Python) Tj ET
+0.240 0.290 0.370 rg
+BT /F1 7.30 Tf 276.00 88.70 Td (200) Tj ET
+0.240 0.290 0.370 rg
+BT /F1 7.30 Tf 328.00 88.70 Td (Runs all 5 Table 6.1 checks live inside Python and returns) Tj ET
+0.240 0.290 0.370 rg
+BT /F1 7.30 Tf 328.00 78.90 Td (measured pass/fail results.) Tj ET
+0.45 w
+0.978 0.984 0.992 rg
+0.860 0.890 0.930 RG
+44.00 43.80 507.00 28.60 re B
+0.080 0.120 0.200 rg
+BT /F3 7.30 Tf 50.00 60.10 Td (GET) Tj ET
+0.240 0.290 0.370 rg
+BT /F3 7.30 Tf 108.00 60.10 Td (/api/sklearn-reference) Tj ET
+0.240 0.290 0.370 rg
+BT /F1 7.30 Tf 228.00 60.10 Td (Express) Tj ET
+0.240 0.290 0.370 rg
+BT /F1 7.30 Tf 276.00 60.10 Td (200) Tj ET
+0.240 0.290 0.370 rg
+BT /F1 7.30 Tf 328.00 60.10 Td (Returns backend/report_sklearn_reference.py and) Tj ET
+0.240 0.290 0.370 rg
+BT /F1 7.30 Tf 328.00 50.30 Td (requirements.txt.) Tj ET
+0.860 0.890 0.930 RG
+0.60 w 44.00 42.00 m 551.00 42.00 l S
+0.450 0.500 0.580 rg
+BT /F1 7.50 Tf 44.00 28.00 Td (XAI Fraud Lab  |  How It's Built & Viva Guide  |  RIT Hassan \(VTU 2026-27\)) Tj ET
+0.390 0.450 0.550 rg
+BT /F2 7.50 Tf 499.00 28.00 Td (Page 2 of 5) Tj ET
+endstream
+endobj
+9 0 obj
+<< /Type /Page /Parent 5 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 1 0 R /F2 2 0 R /F3 3 0 R /F4 4 0 R >> >> /Contents 8 0 R >>
+endobj
+10 0 obj
+<< /Length 7199 >>
+stream
+0.60 w
+0.114 0.306 0.847 rg
+0.00 832.00 595.00 10.00 re f
+0.60 w
+0.114 0.306 0.847 rg
+44.00 793.00 3.00 14.00 re f
+0.060 0.090 0.160 rg
+BT /F2 12.00 Tf 54.00 796.00 Td (6. Project File Structure) Tj ET
+0.390 0.450 0.550 rg
+BT /F1 8.00 Tf 54.00 782.00 Td (Where every backend, gateway, and frontend responsibility lives) Tj ET
+0.880 0.910 0.940 RG
+0.70 w 44.00 774.00 m 551.00 774.00 l S
+0.60 w
+0.059 0.090 0.165 rg
+44.00 444.60 507.00 316.40 re f
+0.580 0.720 0.990 rg
+BT /F3 7.00 Tf 56.00 745.00 Td (backend/) Tj ET
+0.860 0.900 0.950 rg
+BT /F3 7.00 Tf 56.00 733.60 Td (  fraud_engine.py              # Synthetic data \(40k\), stratified split, 3 ML models, exact Shapley, test suite) Tj ET
+0.860 0.900 0.950 rg
+BT /F3 7.00 Tf 56.00 722.20 Td (  api_server.py                # Python 3.11 ThreadingHTTPServer REST API \(127.0.0.1:5001\)) Tj ET
+0.860 0.900 0.950 rg
+BT /F3 7.00 Tf 56.00 710.80 Td (  analyst_decisions.json       # Persisted analyst review verdicts \(created on first save\)) Tj ET
+0.860 0.900 0.950 rg
+BT /F3 7.00 Tf 56.00 699.40 Td (  report_sklearn_reference.py  # Verbatim scikit-learn + NumPy script from Chapter 5.3 & Appendix) Tj ET
+0.860 0.900 0.950 rg
+BT /F3 7.00 Tf 56.00 688.00 Td (  requirements.txt             # Optional local dependencies: numpy, scikit-learn, matplotlib) Tj ET
+0.860 0.900 0.950 rg
+BT /F3 7.00 Tf 56.00 669.60 Td (server.ts                      # Express 4 gateway on port 3000 \(spawns Python + proxies /api/* + serves UI\)) Tj ET
+0.860 0.900 0.950 rg
+BT /F3 7.00 Tf 56.00 658.20 Td (package.json                   # Scripts: dev \('tsx server.ts'\), start \('node server.ts'\), build \('vite build'\)) Tj ET
+0.580 0.720 0.990 rg
+BT /F3 7.00 Tf 56.00 639.80 Td (src/) Tj ET
+0.860 0.900 0.950 rg
+BT /F3 7.00 Tf 56.00 628.40 Td (  api.ts                       # Typed browser fetch\(\) client calling /api/*) Tj ET
+0.860 0.900 0.950 rg
+BT /F3 7.00 Tf 56.00 617.00 Td (  types.ts                     # Shared TypeScript interfaces matching Python JSON responses) Tj ET
+0.860 0.900 0.950 rg
+BT /F3 7.00 Tf 56.00 605.60 Td (  index.css                    # Tailwind CSS v4 imports, theme fonts, slider styles) Tj ET
+0.860 0.900 0.950 rg
+BT /F3 7.00 Tf 56.00 594.20 Td (  App.tsx                      # Dashboard shell, sidebar navigation, breadcrumb bar) Tj ET
+0.580 0.720 0.990 rg
+BT /F3 7.00 Tf 56.00 582.80 Td (  components/) Tj ET
+0.860 0.900 0.950 rg
+BT /F3 7.00 Tf 56.00 571.40 Td (    OverviewView.tsx           # KPI strip, Live vs Report Table 7.1 toggle, model & importance charts) Tj ET
+0.860 0.900 0.950 rg
+BT /F3 7.00 Tf 56.00 560.00 Td (    ScorerView.tsx             # 8-attribute form, presets, diverging Shapley chart, what-if, analyst form) Tj ET
+0.860 0.900 0.950 rg
+BT /F3 7.00 Tf 56.00 548.60 Td (    ThresholdView.tsx          # Threshold slider \(0.02-0.95\), live Confusion Matrix, PR curve, Table 7.2) Tj ET
+0.860 0.900 0.950 rg
+BT /F3 7.00 Tf 56.00 537.20 Td (    QueueView.tsx              # Searchable/filterable test transaction queue & saved decisions log) Tj ET
+0.860 0.900 0.950 rg
+BT /F3 7.00 Tf 56.00 525.80 Td (    TestsView.tsx              # Live Table 6.1 test suite runner & HTTP 400 ValueError demo) Tj ET
+0.860 0.900 0.950 rg
+BT /F3 7.00 Tf 56.00 514.40 Td (    Charts.tsx                 # Reusable responsive SVG data visualization components) Tj ET
+0.580 0.720 0.990 rg
+BT /F3 7.00 Tf 56.00 496.00 Td (public/) Tj ET
+0.860 0.900 0.950 rg
+BT /F3 7.00 Tf 56.00 484.60 Td (  assets/aistudio/XAI_Fraud_Detection_Report_v3_87fd98ab.pdf   # Original uploaded project report) Tj ET
+0.860 0.900 0.950 rg
+BT /F3 7.00 Tf 56.00 473.20 Td (  XAI_Fraud_Lab_How_Its_Built_Guide.pdf                        # This standalone technical guide) Tj ET
+0.60 w
+0.114 0.306 0.847 rg
+44.00 415.60 3.00 14.00 re f
+0.060 0.090 0.160 rg
+BT /F2 12.00 Tf 54.00 418.60 Td (7. Verified Input Validation & Security Safeguards) Tj ET
+0.390 0.450 0.550 rg
+BT /F1 8.00 Tf 54.00 404.60 Td (How invalid data and common web risks are handled across all layers) Tj ET
+0.880 0.910 0.940 RG
+0.70 w 44.00 396.60 m 551.00 396.60 l S
+0.60 w
+0.945 0.960 0.976 rg
+0.820 0.850 0.900 RG
+44.00 363.60 507.00 20.00 re B
+0.150 0.200 0.280 rg
+BT /F2 7.60 Tf 50.00 370.60 Td (Safeguard) Tj ET
+0.150 0.200 0.280 rg
+BT /F2 7.60 Tf 182.00 370.60 Td (Implementation Detail) Tj ET
+0.45 w
+1.000 1.000 1.000 rg
+0.860 0.890 0.930 RG
+44.00 321.50 507.00 42.10 re B
+0.080 0.120 0.200 rg
+BT /F2 7.60 Tf 50.00 350.20 Td (Strict Feature Validation) Tj ET
+0.240 0.290 0.370 rg
+BT /F1 7.60 Tf 182.00 350.20 Td (Python validates all 8 required keys, finite numeric types, non-negative bounds, hour 0-23,) Tj ET
+0.240 0.290 0.370 rg
+BT /F1 7.60 Tf 182.00 339.70 Td (and binary 0/1 flags. Sending 5 features raises a real ValueError returned as HTTP 400 \(Test) Tj ET
+0.240 0.290 0.370 rg
+BT /F1 7.60 Tf 182.00 329.20 Td (Case 5\).) Tj ET
+0.45 w
+0.978 0.984 0.992 rg
+0.860 0.890 0.930 RG
+44.00 289.90 507.00 31.60 re B
+0.080 0.120 0.200 rg
+BT /F2 7.60 Tf 50.00 308.10 Td (Allowlisted Proxy Routes) Tj ET
+0.240 0.290 0.370 rg
+BT /F1 7.60 Tf 182.00 308.10 Td (Express only forwards explicitly listed paths \(ALLOWED_GET_PATHS and ALLOWED_POST_PATHS\) to) Tj ET
+0.240 0.290 0.370 rg
+BT /F1 7.60 Tf 182.00 297.60 Td (Python -- no arbitrary URL forwarding or open proxy.) Tj ET
+0.45 w
+1.000 1.000 1.000 rg
+0.860 0.890 0.930 RG
+44.00 258.30 507.00 31.60 re B
+0.080 0.120 0.200 rg
+BT /F2 7.60 Tf 50.00 276.50 Td (No Shell Injection) Tj ET
+0.240 0.290 0.370 rg
+BT /F1 7.60 Tf 182.00 276.50 Td (server.ts launches python3 using child_process.spawn with a fixed argument array \(no shell:) Tj ET
+0.240 0.290 0.370 rg
+BT /F1 7.60 Tf 182.00 266.00 Td (true, zero user input passed to process arguments\).) Tj ET
+0.45 w
+0.978 0.984 0.992 rg
+0.860 0.890 0.930 RG
+44.00 226.70 507.00 31.60 re B
+0.080 0.120 0.200 rg
+BT /F2 7.60 Tf 50.00 244.90 Td (Payload Size Limits) Tj ET
+0.240 0.290 0.370 rg
+BT /F1 7.60 Tf 182.00 244.90 Td (JSON request bodies are capped at 64 KB on both Express and Python to prevent oversized) Tj ET
+0.240 0.290 0.370 rg
+BT /F1 7.60 Tf 182.00 234.40 Td (payload abuse.) Tj ET
+0.45 w
+1.000 1.000 1.000 rg
+0.860 0.890 0.930 RG
+44.00 195.10 507.00 31.60 re B
+0.080 0.120 0.200 rg
+BT /F2 7.60 Tf 50.00 213.30 Td (Safe DOM Rendering \(XSS\)) Tj ET
+0.240 0.290 0.370 rg
+BT /F1 7.60 Tf 182.00 213.30 Td (All dynamic strings, notes, and API outputs are rendered safely through React JSX bindings) Tj ET
+0.240 0.290 0.370 rg
+BT /F1 7.60 Tf 182.00 202.80 Td (without raw HTML injection.) Tj ET
+0.60 w
+0.945 0.960 0.976 rg
+0.820 0.850 0.900 RG
+44.00 125.10 507.00 48.00 re B
+0.060 0.090 0.160 rg
+BT /F2 8.40 Tf 56.00 157.10 Td (Running the Original scikit-learn Script Locally \(Laptop / Jupyter / VS Code\)) Tj ET
+0.114 0.306 0.847 rg
+BT /F3 7.80 Tf 56.00 142.10 Td (pip install -r backend/requirements.txt) Tj ET
+0.059 0.463 0.431 rg
+BT /F3 7.80 Tf 269.00 142.10 Td (python backend/report_sklearn_reference.py) Tj ET
+0.860 0.890 0.930 RG
+0.60 w 44.00 42.00 m 551.00 42.00 l S
+0.450 0.500 0.580 rg
+BT /F1 7.50 Tf 44.00 28.00 Td (XAI Fraud Lab  |  How It's Built & Viva Guide  |  RIT Hassan \(VTU 2026-27\)) Tj ET
+0.390 0.450 0.550 rg
+BT /F2 7.50 Tf 499.00 28.00 Td (Page 3 of 5) Tj ET
+endstream
+endobj
+11 0 obj
+<< /Type /Page /Parent 5 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 1 0 R /F2 2 0 R /F3 3 0 R /F4 4 0 R >> >> /Contents 10 0 R >>
+endobj
+12 0 obj
+<< /Length 12123 >>
+stream
+0.60 w
+0.114 0.306 0.847 rg
+0.00 832.00 595.00 10.00 re f
+0.60 w
+0.114 0.306 0.847 rg
+44.00 793.00 3.00 14.00 re f
+0.060 0.090 0.160 rg
+BT /F2 12.00 Tf 54.00 796.00 Td (8. Machine Learning Pipeline & Dataset Attributes) Tj ET
+0.390 0.450 0.550 rg
+BT /F1 8.00 Tf 54.00 782.00 Td (Implemented in backend/fraud_engine.py matching Chapters 4 & 5 of the report) Tj ET
+0.880 0.910 0.940 RG
+0.70 w 44.00 774.00 m 551.00 774.00 l S
+0.60 w
+0.945 0.960 0.976 rg
+0.820 0.850 0.900 RG
+44.00 741.00 507.00 20.00 re B
+0.150 0.200 0.280 rg
+BT /F2 7.60 Tf 50.00 748.00 Td (Attribute) Tj ET
+0.150 0.200 0.280 rg
+BT /F2 7.60 Tf 168.00 748.00 Td (Type) Tj ET
+0.150 0.200 0.280 rg
+BT /F2 7.60 Tf 230.00 748.00 Td (Unit) Tj ET
+0.150 0.200 0.280 rg
+BT /F2 7.60 Tf 286.00 748.00 Td (Description \(Table 4.1\)) Tj ET
+0.45 w
+1.000 1.000 1.000 rg
+0.860 0.890 0.930 RG
+44.00 722.40 507.00 18.60 re B
+0.080 0.120 0.200 rg
+BT /F3 7.60 Tf 50.00 728.60 Td (amount) Tj ET
+0.240 0.290 0.370 rg
+BT /F1 7.60 Tf 168.00 728.60 Td (Float) Tj ET
+0.240 0.290 0.370 rg
+BT /F1 7.60 Tf 230.00 728.60 Td (INR) Tj ET
+0.240 0.290 0.370 rg
+BT /F1 7.60 Tf 286.00 728.60 Td (Transaction monetary value) Tj ET
+0.45 w
+0.978 0.984 0.992 rg
+0.860 0.890 0.930 RG
+44.00 703.80 507.00 18.60 re B
+0.080 0.120 0.200 rg
+BT /F3 7.60 Tf 50.00 710.00 Td (hour) Tj ET
+0.240 0.290 0.370 rg
+BT /F1 7.60 Tf 168.00 710.00 Td (Integer) Tj ET
+0.240 0.290 0.370 rg
+BT /F1 7.60 Tf 230.00 710.00 Td (0-23) Tj ET
+0.240 0.290 0.370 rg
+BT /F1 7.60 Tf 286.00 710.00 Td (Hour of day when the card payment occurred) Tj ET
+0.45 w
+1.000 1.000 1.000 rg
+0.860 0.890 0.930 RG
+44.00 685.20 507.00 18.60 re B
+0.080 0.120 0.200 rg
+BT /F3 7.60 Tf 50.00 691.40 Td (dist_home_km) Tj ET
+0.240 0.290 0.370 rg
+BT /F1 7.60 Tf 168.00 691.40 Td (Float) Tj ET
+0.240 0.290 0.370 rg
+BT /F1 7.60 Tf 230.00 691.40 Td (km) Tj ET
+0.240 0.290 0.370 rg
+BT /F1 7.60 Tf 286.00 691.40 Td (Distance from cardholder's usual home location) Tj ET
+0.45 w
+0.978 0.984 0.992 rg
+0.860 0.890 0.930 RG
+44.00 666.60 507.00 18.60 re B
+0.080 0.120 0.200 rg
+BT /F3 7.60 Tf 50.00 672.80 Td (txn_last_24h) Tj ET
+0.240 0.290 0.370 rg
+BT /F1 7.60 Tf 168.00 672.80 Td (Integer) Tj ET
+0.240 0.290 0.370 rg
+BT /F1 7.60 Tf 230.00 672.80 Td (count) Tj ET
+0.240 0.290 0.370 rg
+BT /F1 7.60 Tf 286.00 672.80 Td (Number of transactions in the previous 24 hours) Tj ET
+0.45 w
+1.000 1.000 1.000 rg
+0.860 0.890 0.930 RG
+44.00 648.00 507.00 18.60 re B
+0.080 0.120 0.200 rg
+BT /F3 7.60 Tf 50.00 654.20 Td (amt_to_avg) Tj ET
+0.240 0.290 0.370 rg
+BT /F1 7.60 Tf 168.00 654.20 Td (Float) Tj ET
+0.240 0.290 0.370 rg
+BT /F1 7.60 Tf 230.00 654.20 Td (ratio) Tj ET
+0.240 0.290 0.370 rg
+BT /F1 7.60 Tf 286.00 654.20 Td (Transaction amount relative to usual spending) Tj ET
+0.45 w
+0.978 0.984 0.992 rg
+0.860 0.890 0.930 RG
+44.00 629.40 507.00 18.60 re B
+0.080 0.120 0.200 rg
+BT /F3 7.60 Tf 50.00 635.60 Td (new_device) Tj ET
+0.240 0.290 0.370 rg
+BT /F1 7.60 Tf 168.00 635.60 Td (Binary) Tj ET
+0.240 0.290 0.370 rg
+BT /F1 7.60 Tf 230.00 635.60 Td (0 or 1) Tj ET
+0.240 0.290 0.370 rg
+BT /F1 7.60 Tf 286.00 635.60 Td (1 if device has not been seen before) Tj ET
+0.45 w
+1.000 1.000 1.000 rg
+0.860 0.890 0.930 RG
+44.00 610.80 507.00 18.60 re B
+0.080 0.120 0.200 rg
+BT /F3 7.60 Tf 50.00 617.00 Td (foreign) Tj ET
+0.240 0.290 0.370 rg
+BT /F1 7.60 Tf 168.00 617.00 Td (Binary) Tj ET
+0.240 0.290 0.370 rg
+BT /F1 7.60 Tf 230.00 617.00 Td (0 or 1) Tj ET
+0.240 0.290 0.370 rg
+BT /F1 7.60 Tf 286.00 617.00 Td (1 if the transaction is international) Tj ET
+0.45 w
+0.978 0.984 0.992 rg
+0.860 0.890 0.930 RG
+44.00 592.20 507.00 18.60 re B
+0.080 0.120 0.200 rg
+BT /F3 7.60 Tf 50.00 598.40 Td (account_age_days) Tj ET
+0.240 0.290 0.370 rg
+BT /F1 7.60 Tf 168.00 598.40 Td (Integer) Tj ET
+0.240 0.290 0.370 rg
+BT /F1 7.60 Tf 230.00 598.40 Td (days) Tj ET
+0.240 0.290 0.370 rg
+BT /F1 7.60 Tf 286.00 598.40 Td (Age of the cardholder account in days) Tj ET
+0.220 0.270 0.350 rg
+BT /F1 8.20 Tf 44.00 580.20 Td (Stratified Split: 40,000 synthetic records \(fixed seed = 42\) are divided while preserving fraud) Tj ET
+0.220 0.270 0.350 rg
+BT /F1 8.20 Tf 44.00 568.60 Td (proportion into 22,400 training \(56%\), 5,600 validation \(14%\), and 12,000 test \(30%\) records.) Tj ET
+0.220 0.270 0.350 rg
+BT /F1 8.20 Tf 44.00 557.00 Td (Features are standardised ONLY for Logistic Regression. Both Logistic Regression and Random) Tj ET
+0.220 0.270 0.350 rg
+BT /F1 8.20 Tf 44.00 545.40 Td (Forest apply balanced class weights. Gradient Boosting fits shallow depth-3 Newton-boosted) Tj ET
+0.220 0.270 0.350 rg
+BT /F1 8.20 Tf 44.00 533.80 Td (decision trees. Each model picks its threshold by scanning 187 evenly spaced values from 0.02 to) Tj ET
+0.220 0.270 0.350 rg
+BT /F1 8.20 Tf 44.00 522.20 Td (0.95 to maximise validation F1-score.) Tj ET
+0.60 w
+0.114 0.306 0.847 rg
+44.00 491.60 3.00 14.00 re f
+0.060 0.090 0.160 rg
+BT /F2 12.00 Tf 54.00 494.60 Td (9. Exact Shapley Value Calculation \(2^8 = 256 Coalitions\)) Tj ET
+0.390 0.450 0.550 rg
+BT /F1 8.00 Tf 54.00 480.60 Td (Post-hoc, model-agnostic, deterministic explanations in log-odds space) Tj ET
+0.880 0.910 0.940 RG
+0.70 w 44.00 472.60 m 551.00 472.60 l S
+0.70 w
+0.937 0.965 1.000 rg
+0.114 0.306 0.847 RG
+44.00 405.60 507.00 54.00 re B
+0.060 0.140 0.350 rg
+BT /F4 8.50 Tf 56.00 442.60 Td (phi_j  =  Sum over S subset N\\{j} [  |S|! * \(n - |S| - 1\)! / n!  ]  *  [ v\(S U {j}\) - v\(S\) ]) Tj ET
+0.200 0.280 0.420 rg
+BT /F3 7.60 Tf 56.00 427.60 Td (v\(S\)   =  average log-odds logit\(clip\(p, 1e-9, 1 - 1e-9\)\) with only features in S fixed) Tj ET
+0.059 0.463 0.431 rg
+BT /F3 7.60 Tf 56.00 414.60 Td (Check  =  base_value + Sum\(phi_j\) == model_output_log_odds   \(additivity error ~ 3e-16\)) Tj ET
+0.220 0.270 0.350 rg
+BT /F1 8.10 Tf 44.00 391.60 Td (Performance Note: Exact Shapley evaluates all 256 feature subsets per explanation. Logistic) Tj ET
+0.220 0.270 0.350 rg
+BT /F1 8.10 Tf 44.00 380.20 Td (Regression evaluates all 100 background training rows analytically. For tree ensembles \(Gradient) Tj ET
+0.220 0.270 0.350 rg
+BT /F1 8.10 Tf 44.00 368.80 Td (Boosting & Random Forest\), live scoring uses 50 of the 100 background rows so pure Python) Tj ET
+0.220 0.270 0.350 rg
+BT /F1 8.10 Tf 44.00 357.40 Td (responds in ~124 ms per transaction. Startup global feature importance uses 36 sampled test rows) Tj ET
+0.220 0.270 0.350 rg
+BT /F1 8.10 Tf 44.00 346.00 Td (x 16 background rows to keep startup time fast \(~10 seconds total\).) Tj ET
+0.60 w
+0.114 0.306 0.847 rg
+44.00 315.60 3.00 14.00 re f
+0.060 0.090 0.160 rg
+BT /F2 12.00 Tf 54.00 318.60 Td (10. Live Pure-Python Run vs. Report Table 7.1 \(scikit-learn\)) Tj ET
+0.390 0.450 0.550 rg
+BT /F1 8.00 Tf 54.00 304.60 Td (Honest side-by-side comparison explaining why the UI provides both views) Tj ET
+0.880 0.910 0.940 RG
+0.70 w 44.00 296.60 m 551.00 296.60 l S
+0.60 w
+0.945 0.960 0.976 rg
+0.820 0.850 0.900 RG
+44.00 263.60 507.00 20.00 re B
+0.150 0.200 0.280 rg
+BT /F2 7.60 Tf 50.00 270.60 Td (Model & Source) Tj ET
+0.150 0.200 0.280 rg
+BT /F2 7.60 Tf 192.00 270.60 Td (Runtime) Tj ET
+0.150 0.200 0.280 rg
+BT /F2 7.60 Tf 262.00 270.60 Td (Thr.) Tj ET
+0.150 0.200 0.280 rg
+BT /F2 7.60 Tf 312.00 270.60 Td (Prec.) Tj ET
+0.150 0.200 0.280 rg
+BT /F2 7.60 Tf 361.00 270.60 Td (Recall) Tj ET
+0.150 0.200 0.280 rg
+BT /F2 7.60 Tf 410.00 270.60 Td (F1) Tj ET
+0.150 0.200 0.280 rg
+BT /F2 7.60 Tf 459.00 270.60 Td (ROC) Tj ET
+0.150 0.200 0.280 rg
+BT /F2 7.60 Tf 508.00 270.60 Td (PR-AUC) Tj ET
+0.45 w
+1.000 1.000 1.000 rg
+0.860 0.890 0.930 RG
+44.00 244.80 507.00 18.80 re B
+0.080 0.120 0.200 rg
+BT /F2 7.40 Tf 50.00 251.20 Td (Logistic Regression \(Report\)) Tj ET
+0.240 0.290 0.370 rg
+BT /F1 7.40 Tf 192.00 251.20 Td (scikit-learn) Tj ET
+0.240 0.290 0.370 rg
+BT /F3 7.40 Tf 262.00 251.20 Td (--) Tj ET
+0.240 0.290 0.370 rg
+BT /F3 7.40 Tf 312.00 251.20 Td (0.202) Tj ET
+0.240 0.290 0.370 rg
+BT /F3 7.40 Tf 361.00 251.20 Td (0.376) Tj ET
+0.240 0.290 0.370 rg
+BT /F3 7.40 Tf 410.00 251.20 Td (0.263) Tj ET
+0.240 0.290 0.370 rg
+BT /F3 7.40 Tf 459.00 251.20 Td (0.873) Tj ET
+0.240 0.290 0.370 rg
+BT /F3 7.40 Tf 508.00 251.20 Td (0.224) Tj ET
+0.45 w
+0.978 0.984 0.992 rg
+0.860 0.890 0.930 RG
+44.00 226.00 507.00 18.80 re B
+0.080 0.120 0.200 rg
+BT /F2 7.40 Tf 50.00 232.40 Td (Random Forest \(Report\)) Tj ET
+0.240 0.290 0.370 rg
+BT /F1 7.40 Tf 192.00 232.40 Td (scikit-learn) Tj ET
+0.240 0.290 0.370 rg
+BT /F3 7.40 Tf 262.00 232.40 Td (--) Tj ET
+0.240 0.290 0.370 rg
+BT /F3 7.40 Tf 312.00 232.40 Td (0.261) Tj ET
+0.240 0.290 0.370 rg
+BT /F3 7.40 Tf 361.00 232.40 Td (0.331) Tj ET
+0.240 0.290 0.370 rg
+BT /F3 7.40 Tf 410.00 232.40 Td (0.292) Tj ET
+0.240 0.290 0.370 rg
+BT /F3 7.40 Tf 459.00 232.40 Td (0.846) Tj ET
+0.240 0.290 0.370 rg
+BT /F3 7.40 Tf 508.00 232.40 Td (0.210) Tj ET
+0.45 w
+1.000 1.000 1.000 rg
+0.860 0.890 0.930 RG
+44.00 207.20 507.00 18.80 re B
+0.080 0.120 0.200 rg
+BT /F2 7.40 Tf 50.00 213.60 Td (Gradient Boosting \(Report\)) Tj ET
+0.240 0.290 0.370 rg
+BT /F1 7.40 Tf 192.00 213.60 Td (scikit-learn) Tj ET
+0.240 0.290 0.370 rg
+BT /F3 7.40 Tf 262.00 213.60 Td (0.135) Tj ET
+0.240 0.290 0.370 rg
+BT /F3 7.40 Tf 312.00 213.60 Td (0.313) Tj ET
+0.240 0.290 0.370 rg
+BT /F3 7.40 Tf 361.00 213.60 Td (0.337) Tj ET
+0.240 0.290 0.370 rg
+BT /F3 7.40 Tf 410.00 213.60 Td (0.324) Tj ET
+0.240 0.290 0.370 rg
+BT /F3 7.40 Tf 459.00 213.60 Td (0.863) Tj ET
+0.240 0.290 0.370 rg
+BT /F3 7.40 Tf 508.00 213.60 Td (0.245) Tj ET
+0.45 w
+0.978 0.984 0.992 rg
+0.860 0.890 0.930 RG
+44.00 188.40 507.00 18.80 re B
+0.080 0.120 0.200 rg
+BT /F2 7.40 Tf 50.00 194.80 Td (Logistic Regression \(Live\)) Tj ET
+0.240 0.290 0.370 rg
+BT /F1 7.40 Tf 192.00 194.80 Td (Pure Python) Tj ET
+0.240 0.290 0.370 rg
+BT /F3 7.40 Tf 262.00 194.80 Td (0.935*) Tj ET
+0.240 0.290 0.370 rg
+BT /F3 7.40 Tf 312.00 194.80 Td (0.441) Tj ET
+0.240 0.290 0.370 rg
+BT /F3 7.40 Tf 361.00 194.80 Td (0.196) Tj ET
+0.240 0.290 0.370 rg
+BT /F3 7.40 Tf 410.00 194.80 Td (0.272) Tj ET
+0.240 0.290 0.370 rg
+BT /F3 7.40 Tf 459.00 194.80 Td (0.864) Tj ET
+0.240 0.290 0.370 rg
+BT /F3 7.40 Tf 508.00 194.80 Td (0.261) Tj ET
+0.45 w
+1.000 1.000 1.000 rg
+0.860 0.890 0.930 RG
+44.00 169.60 507.00 18.80 re B
+0.080 0.120 0.200 rg
+BT /F2 7.40 Tf 50.00 176.00 Td (Random Forest \(Live\)) Tj ET
+0.240 0.290 0.370 rg
+BT /F1 7.40 Tf 192.00 176.00 Td (Pure Python) Tj ET
+0.240 0.290 0.370 rg
+BT /F3 7.40 Tf 262.00 176.00 Td (0.950*) Tj ET
+0.240 0.290 0.370 rg
+BT /F3 7.40 Tf 312.00 176.00 Td (0.188) Tj ET
+0.240 0.290 0.370 rg
+BT /F3 7.40 Tf 361.00 176.00 Td (0.306) Tj ET
+0.240 0.290 0.370 rg
+BT /F3 7.40 Tf 410.00 176.00 Td (0.233) Tj ET
+0.240 0.290 0.370 rg
+BT /F3 7.40 Tf 459.00 176.00 Td (0.825) Tj ET
+0.240 0.290 0.370 rg
+BT /F3 7.40 Tf 508.00 176.00 Td (0.170) Tj ET
+0.45 w
+0.978 0.984 0.992 rg
+0.860 0.890 0.930 RG
+44.00 150.80 507.00 18.80 re B
+0.080 0.120 0.200 rg
+BT /F2 7.40 Tf 50.00 157.20 Td (Gradient Boosting \(Live\)) Tj ET
+0.240 0.290 0.370 rg
+BT /F1 7.40 Tf 192.00 157.20 Td (Pure Python) Tj ET
+0.240 0.290 0.370 rg
+BT /F3 7.40 Tf 262.00 157.20 Td (0.330) Tj ET
+0.240 0.290 0.370 rg
+BT /F3 7.40 Tf 312.00 157.20 Td (0.317) Tj ET
+0.240 0.290 0.370 rg
+BT /F3 7.40 Tf 361.00 157.20 Td (0.282) Tj ET
+0.240 0.290 0.370 rg
+BT /F3 7.40 Tf 410.00 157.20 Td (0.299) Tj ET
+0.240 0.290 0.370 rg
+BT /F3 7.40 Tf 459.00 157.20 Td (0.867) Tj ET
+0.240 0.290 0.370 rg
+BT /F3 7.40 Tf 508.00 157.20 Td (0.267) Tj ET
+0.350 0.400 0.480 rg
+BT /F1 7.80 Tf 44.00 138.80 Td (*Note \(Chapter 5.6\): Balanced class weights shift predicted probabilities upward, so F1-optimal) Tj ET
+0.350 0.400 0.480 rg
+BT /F1 7.80 Tf 44.00 128.00 Td (thresholds for LR/RF in the live run sit near 0.935-0.950. As warned in the report, weighted) Tj ET
+0.350 0.400 0.480 rg
+BT /F1 7.80 Tf 44.00 117.20 Td (scores are not calibrated fraud odds. Live Gradient Boosting achieves ROC-AUC 0.867 and PR-AUC) Tj ET
+0.350 0.400 0.480 rg
+BT /F1 7.80 Tf 44.00 106.40 Td (0.267 -- closely matching the report's 0.863 and 0.245.) Tj ET
+0.860 0.890 0.930 RG
+0.60 w 44.00 42.00 m 551.00 42.00 l S
+0.450 0.500 0.580 rg
+BT /F1 7.50 Tf 44.00 28.00 Td (XAI Fraud Lab  |  How It's Built & Viva Guide  |  RIT Hassan \(VTU 2026-27\)) Tj ET
+0.390 0.450 0.550 rg
+BT /F2 7.50 Tf 499.00 28.00 Td (Page 4 of 5) Tj ET
+endstream
+endobj
+13 0 obj
+<< /Type /Page /Parent 5 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 1 0 R /F2 2 0 R /F3 3 0 R /F4 4 0 R >> >> /Contents 12 0 R >>
+endobj
+14 0 obj
+<< /Length 7583 >>
+stream
+0.60 w
+0.114 0.306 0.847 rg
+0.00 832.00 595.00 10.00 re f
+0.60 w
+0.114 0.306 0.847 rg
+44.00 793.00 3.00 14.00 re f
+0.060 0.090 0.160 rg
+BT /F2 12.00 Tf 54.00 796.00 Td (11. Teacher & Viva Questions \(10 Ready-to-Speak Answers\)) Tj ET
+0.390 0.450 0.550 rg
+BT /F1 8.00 Tf 54.00 782.00 Td (Concise, accurate responses covering architecture, libraries, math, and limitations) Tj ET
+0.880 0.910 0.940 RG
+0.70 w 44.00 774.00 m 551.00 774.00 l S
+0.114 0.306 0.847 rg
+BT /F2 8.50 Tf 44.00 761.00 Td (1. How are the frontend and backend connected?) Tj ET
+0.200 0.250 0.330 rg
+BT /F1 8.00 Tf 52.00 749.50 Td (The React + TypeScript frontend runs in the browser on port 3000 and sends JSON requests using) Tj ET
+0.200 0.250 0.330 rg
+BT /F1 8.00 Tf 52.00 738.70 Td (fetch\('/api/...'\). Express on port 3000 acts as a gateway: it starts the Python 3.11 server on) Tj ET
+0.200 0.250 0.330 rg
+BT /F1 8.00 Tf 52.00 727.90 Td (private port 5001, forwards approved /api/* calls to Python, and returns Python's JSON) Tj ET
+0.200 0.250 0.330 rg
+BT /F1 8.00 Tf 52.00 717.10 Td (response to update the charts with zero CORS issues.) Tj ET
+0.910 0.930 0.960 RG
+0.50 w 44.00 702.30 m 551.00 702.30 l S
+0.114 0.306 0.847 rg
+BT /F2 8.50 Tf 44.00 695.30 Td (2. Which libraries were used in this project?) Tj ET
+0.200 0.250 0.330 rg
+BT /F1 8.00 Tf 52.00 683.80 Td (The live Python backend uses Python 3.11 standard library modules \(http.server, math, random,) Tj ET
+0.200 0.250 0.330 rg
+BT /F1 8.00 Tf 52.00 673.00 Td (itertools, json\) with no pip install needed. The original report script using NumPy, scikit-) Tj ET
+0.200 0.250 0.330 rg
+BT /F1 8.00 Tf 52.00 662.20 Td (learn, and Matplotlib is also included in backend/report_sklearn_reference.py. The web layer) Tj ET
+0.200 0.250 0.330 rg
+BT /F1 8.00 Tf 52.00 651.40 Td (uses Node.js, Express 4, React 19, TypeScript, Vite, Tailwind CSS v4, Lucide icons, and custom) Tj ET
+0.200 0.250 0.330 rg
+BT /F1 8.00 Tf 52.00 640.60 Td (responsive SVG charts.) Tj ET
+0.910 0.930 0.960 RG
+0.50 w 44.00 625.80 m 551.00 625.80 l S
+0.114 0.306 0.847 rg
+BT /F2 8.50 Tf 44.00 618.80 Td (3. Why did you use Express in front of Python?) Tj ET
+0.200 0.250 0.330 rg
+BT /F1 8.00 Tf 52.00 607.30 Td (The web preview exposes only one public port \(3000\). Express serves the React app, manages the) Tj ET
+0.200 0.250 0.330 rg
+BT /F1 8.00 Tf 52.00 596.50 Td (Python child process lifecycle, enforces route allowlists and body limits, and proxies /api/*) Tj ET
+0.200 0.250 0.330 rg
+BT /F1 8.00 Tf 52.00 585.70 Td (to localhost port 5001 cleanly.) Tj ET
+0.910 0.930 0.960 RG
+0.50 w 44.00 570.90 m 551.00 570.90 l S
+0.114 0.306 0.847 rg
+BT /F2 8.50 Tf 44.00 563.90 Td (4. Why pure Python here instead of scikit-learn?) Tj ET
+0.200 0.250 0.330 rg
+BT /F1 8.00 Tf 52.00 552.40 Td (This container environment has Python 3.11 without pip, NumPy, or scikit-learn. Writing real) Tj ET
+0.200 0.250 0.330 rg
+BT /F1 8.00 Tf 52.00 541.60 Td (gradient-descent Logistic Regression, bagged Random Forest, Newton-boosted Gradient Boosting,) Tj ET
+0.200 0.250 0.330 rg
+BT /F1 8.00 Tf 52.00 530.80 Td (and exact 256-subset Shapley attribution in pure Python lets the server genuinely train and) Tj ET
+0.200 0.250 0.330 rg
+BT /F1 8.00 Tf 52.00 520.00 Td (run everywhere. The UI also lets you toggle to Report Table 7.1 benchmarks.) Tj ET
+0.910 0.930 0.960 RG
+0.50 w 44.00 505.20 m 551.00 505.20 l S
+0.114 0.306 0.847 rg
+BT /F2 8.50 Tf 44.00 498.20 Td (5. How does exact Shapley calculation work, and why 256 subsets?) Tj ET
+0.200 0.250 0.330 rg
+BT /F1 8.00 Tf 52.00 486.70 Td (With 8 features there are 2^8 = 256 possible feature subsets. For each subset S, known) Tj ET
+0.200 0.250 0.330 rg
+BT /F1 8.00 Tf 52.00 475.90 Td (features take the transaction's real values while missing features are filled from background) Tj ET
+0.200 0.250 0.330 rg
+BT /F1 8.00 Tf 52.00 465.10 Td (training rows, giving average log-odds v\(S\). Each feature receives the weighted average of) Tj ET
+0.200 0.250 0.330 rg
+BT /F1 8.00 Tf 52.00 454.30 Td (marginal differences v\(S U {j}\) - v\(S\) across all coalitions.) Tj ET
+0.910 0.930 0.960 RG
+0.50 w 44.00 439.50 m 551.00 439.50 l S
+0.114 0.306 0.847 rg
+BT /F2 8.50 Tf 44.00 432.50 Td (6. Why choose Shapley / SHAP instead of LIME?) Tj ET
+0.200 0.250 0.330 rg
+BT /F1 8.00 Tf 52.00 421.00 Td (LIME relies on random sampling around the transaction, so repeated runs can give different) Tj ET
+0.200 0.250 0.330 rg
+BT /F1 8.00 Tf 52.00 410.20 Td (explanations. Exact Shapley is deterministic \(0.0 repeat difference in Test Case 3\), grounded) Tj ET
+0.200 0.250 0.330 rg
+BT /F1 8.00 Tf 52.00 399.40 Td (in game theory, and satisfies exact additivity \(base + sum of contributions equals model log-) Tj ET
+0.200 0.250 0.330 rg
+BT /F1 8.00 Tf 52.00 388.60 Td (odds output with error ~10^-16\).) Tj ET
+0.910 0.930 0.960 RG
+0.50 w 44.00 373.80 m 551.00 373.80 l S
+0.114 0.306 0.847 rg
+BT /F2 8.50 Tf 44.00 366.80 Td (7. Why evaluate with PR-AUC and F1 instead of Accuracy?) Tj ET
+0.200 0.250 0.330 rg
+BT /F1 8.00 Tf 52.00 355.30 Td (Because fraud is rare \(~1.5% to 1.7%\). Predicting every transaction as genuine gives ~98.5%) Tj ET
+0.200 0.250 0.330 rg
+BT /F1 8.00 Tf 52.00 344.50 Td (accuracy while catching zero frauds. PR-AUC and F1 focus strictly on precision and recall for) Tj ET
+0.200 0.250 0.330 rg
+BT /F1 8.00 Tf 52.00 333.70 Td (the rare fraud class.) Tj ET
+0.910 0.930 0.960 RG
+0.50 w 44.00 318.90 m 551.00 318.90 l S
+0.114 0.306 0.847 rg
+BT /F2 8.50 Tf 44.00 311.90 Td (8. How did you handle class imbalance?) Tj ET
+0.200 0.250 0.330 rg
+BT /F1 8.00 Tf 52.00 300.40 Td (We used two methods from Chapter 5.6: balanced class weights during training \(Logistic) Tj ET
+0.200 0.250 0.330 rg
+BT /F1 8.00 Tf 52.00 289.60 Td (Regression and Random Forest\) and validation-set threshold tuning \(187 steps from 0.02 to) Tj ET
+0.200 0.250 0.330 rg
+BT /F1 8.00 Tf 52.00 278.80 Td (0.95\) to maximise F1 instead of using a default 0.50 cutoff.) Tj ET
+0.910 0.930 0.960 RG
+0.50 w 44.00 264.00 m 551.00 264.00 l S
+0.114 0.306 0.847 rg
+BT /F2 8.50 Tf 44.00 257.00 Td (9. What happens if someone submits incomplete data?) Tj ET
+0.200 0.250 0.330 rg
+BT /F1 8.00 Tf 52.00 245.50 Td (Test Case 5 demonstrates this live: submitting only 5 features triggers Python validation,) Tj ET
+0.200 0.250 0.330 rg
+BT /F1 8.00 Tf 52.00 234.70 Td (raises a real ValueError, and Express returns HTTP 400 with an explicit list of missing) Tj ET
+0.200 0.250 0.330 rg
+BT /F1 8.00 Tf 52.00 223.90 Td (features.) Tj ET
+0.910 0.930 0.960 RG
+0.50 w 44.00 209.10 m 551.00 209.10 l S
+0.114 0.306 0.847 rg
+BT /F2 8.50 Tf 44.00 202.10 Td (10. What are the honest limitations and future enhancements?) Tj ET
+0.200 0.250 0.330 rg
+BT /F1 8.00 Tf 52.00 190.60 Td (The dataset is synthetic with independently sampled attributes, so results do not prove real-) Tj ET
+0.200 0.250 0.330 rg
+BT /F1 8.00 Tf 52.00 179.80 Td (world bank performance. Future work \(Chapter 8.2\) includes testing on real anonymised data) Tj ET
+0.200 0.250 0.330 rg
+BT /F1 8.00 Tf 52.00 169.00 Td (with time-based splits, TreeSHAP for larger feature sets, probability calibration,) Tj ET
+0.200 0.250 0.330 rg
+BT /F1 8.00 Tf 52.00 158.20 Td (behavioural/network features, and automated drift monitoring.) Tj ET
+0.910 0.930 0.960 RG
+0.50 w 44.00 143.40 m 551.00 143.40 l S
+0.860 0.890 0.930 RG
+0.60 w 44.00 42.00 m 551.00 42.00 l S
+0.450 0.500 0.580 rg
+BT /F1 7.50 Tf 44.00 28.00 Td (XAI Fraud Lab  |  How It's Built & Viva Guide  |  RIT Hassan \(VTU 2026-27\)) Tj ET
+0.390 0.450 0.550 rg
+BT /F2 7.50 Tf 499.00 28.00 Td (Page 5 of 5) Tj ET
+endstream
+endobj
+15 0 obj
+<< /Type /Page /Parent 5 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 1 0 R /F2 2 0 R /F3 3 0 R /F4 4 0 R >> >> /Contents 14 0 R >>
+endobj
+16 0 obj
+<< /Type /Catalog /Pages 5 0 R >>
+endobj
+17 0 obj
+<< /Title (XAI Fraud Lab - How It's Built & Viva Guide) /Author (RIT Hassan - Dept. of ISE) >>
+endobj
+xref
+0 18
+0000000000 65535 f 
+0000000015 00000 n 
+0000000112 00000 n 
+0000000214 00000 n 
+0000000309 00000 n 
+0000000409 00000 n 
+0000000493 00000 n 
+0000009708 00000 n 
+0000009864 00000 n 
+0000023002 00000 n 
+0000023158 00000 n 
+0000030410 00000 n 
+0000030568 00000 n 
+0000042745 00000 n 
+0000042903 00000 n 
+0000050539 00000 n 
+0000050697 00000 n 
+0000050747 00000 n 
+trailer
+<< /Size 18 /Root 16 0 R /Info 17 0 R >>
+startxref
+50858
+%%EOF
